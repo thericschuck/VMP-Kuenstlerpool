@@ -138,3 +138,5 @@ WebkitAppearance: 'none' as const,
 - [ ] Rotate iPhone to landscape — check no layout breakage on all pages (/galerie, /technik, /ueber-uns, band subpages)
 - [ ] Swipe through HeroSection slides on touch device — confirm smooth swipe-to-change works
 - [ ] Test masonry gallery columns on iPhone — confirm proper column layout in Safari
+
+//Git Test
